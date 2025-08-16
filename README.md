@@ -32,7 +32,6 @@ By the end of this workshop, you'll have created an AI agent that:
 3. **Part 3: Signal Extraction** (25 min) - Object detection & OCR
 4. **Part 4: LLM Integration** (25 min) - Building intelligent responses
 5. **Part 5: Advanced Use Cases** (15 min) - Real-world applications
-6. **Part 6: Customization & Next Steps** (10 min) - Resources & next steps
 
 ## �� Getting Started
 
@@ -50,14 +49,6 @@ By the end of this workshop, you'll have created an AI agent that:
 3. Open Jupyter notebook: `jupyter notebook`
 4. Copy code from each part file
 
-## 📁 Workshop Files
-
-- `01_setup.py` - Package installation and imports
-- `02_image_capture.py` - Webcam capture and image handling
-- `03_signal_extraction.py` - Object detection and OCR
-- `04_llm_integration.py` - AI agent creation and LLM integration
-- `05_advanced_use_cases.py` - Railway safety and document analysis
-- `06_customization_next_steps.py` - Customization and workshop wrap-up
 
 ## 🔧 Dependencies
 
